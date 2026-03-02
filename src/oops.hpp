@@ -1,5 +1,4 @@
-#pragma once
-
 #include <string>
+using namespace std;
 
-std::string oops();
+int get_valid_integer(int lower, int upper, string prompt, string error_message);
